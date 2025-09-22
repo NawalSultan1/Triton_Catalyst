@@ -2,8 +2,7 @@
 server/*
 
 # --- EXCEPTIONS ---
-# Now, un-ignore the specific directories needed to reach our model repo.
-# Note the trailing slash is important.
+# Un-ignore the path down to the model repository
 !server/docs/
 server/docs/*
 
@@ -11,3 +10,8 @@ server/docs/*
 server/docs/examples/*
 
 !server/docs/examples/model_repository/
+# NOW, IGNORE THE CONTENTS of the model_repository...
+server/docs/examples/model_repository/*
+
+# ...AND FINALLY, MAKE A SPECIFIC EXCEPTION for our densenet model
+!server/docs/examples/model_repository/densenet_onnx/
