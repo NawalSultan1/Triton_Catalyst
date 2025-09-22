@@ -1,0 +1,13 @@
+# Ignore the contents of the server directory
+server/*
+
+# --- EXCEPTIONS ---
+# Now, un-ignore the specific directories needed to reach our model repo.
+# Note the trailing slash is important.
+!server/docs/
+server/docs/*
+
+!server/docs/examples/
+server/docs/examples/*
+
+!server/docs/examples/model_repository/
